@@ -30,12 +30,11 @@ class Solution {
 
         for (int i = 0; i < arr.length; i++) {
 
-            // Find repeated number
             if (i < arr.length - 1 && arr[i] == arr[i + 1]) {
                 result[0] = arr[i];
             }
 
-            // Find missing number
+           
             else if (arr[i] == expected) {
                 expected++;
             }
