@@ -1,47 +1,26 @@
 import java.util.Arrays;
 
 class Solution {
-
-    public int[] convertTo1D(int[][] grid) {
-
-        int n = grid.length;
-        int[] arr = new int[n * n];
-
-        int k = 0;
-
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                arr[k++] = grid[i][j];
-            }
-        }
-
-        return arr;
-    }
-
     public int[] findMissingAndRepeatedValues(int[][] grid) {
+Set<Integer> values = new HashSet<>();
 
-        int[] arr = convertTo1D(grid);
-
-        Arrays.sort(arr);
-
-        int[] result = new int[2];
-
-        int expected = 1;
-
-        for (int i = 0; i < arr.length; i++) {
-
-            if (i < arr.length - 1 && arr[i] == arr[i + 1]) {
-                result[0] = arr[i];
-            }
-
-           
-            else if (arr[i] == expected) {
-                expected++;
+       int n = grid.length;
+       int totalEle= n*n;
+       int a =0;
+       int b=0;
+       int gridSum=0;
+       for(int i =0; i<grid.length; i++){
+        for(int j=0; j<grid[i].length;j++){
+            gridSum=gridSum+grid[i][j];
+            if(!values.add(grid[i][j])){
+                a=grid[i][j];
             }
         }
+       }
+       int exceptedSum= totalEle*(totalEle+1)/2;
+       b= exceptedSum+a-gridSum;
+       return new int[]{a,b};
 
-        result[1] = expected;
 
-        return result;
     }
 }
