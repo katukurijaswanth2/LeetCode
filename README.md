@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/katukurijaswanth2/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/katukurijaswanth2/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/katukurijaswanth2/LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/katukurijaswanth2/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/katukurijaswanth2/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/katukurijaswanth2/LeetCode/tree/master/0048-rotate-image) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/katukurijaswanth2/LeetCode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/katukurijaswanth2/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/katukurijaswanth2/LeetCode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/katukurijaswanth2/LeetCode/tree/master/0169-majority-element) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/katukurijaswanth2/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/katukurijaswanth2/LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/katukurijaswanth2/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/katukurijaswanth2/LeetCode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/katukurijaswanth2/LeetCode/tree/master/0189-rotate-array) |
