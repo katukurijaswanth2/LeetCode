@@ -8,7 +8,8 @@ class Solution {
             int mid = start + (end - start) / 2;
 
             if (nums[start] <= nums[end]) {
-                return Math.min(ans, nums[start]);
+            return  Math.min(ans, nums[start]);
+             
             }
 
             if (nums[start] <= nums[mid]) {
